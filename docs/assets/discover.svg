@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="900" viewBox="0 0 440 900" role="img" aria-label="Niagara Event Finder discover screen">
+<defs>
+  <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8b4de8"/><stop offset="1" stop-color="#b019d1"/></linearGradient>
+  <linearGradient id="hero" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#412769"/><stop offset=".5" stop-color="#191321"/><stop offset="1" stop-color="#0f0c16"/></linearGradient>
+</defs>
+<rect width="440" height="900" rx="34" fill="#121019"/>
+<rect x="20" y="24" width="400" height="852" rx="28" fill="#15121d" stroke="#30283c"/>
+<rect x="40" y="48" width="42" height="42" rx="13" fill="#24202d"/><text x="61" y="75" text-anchor="middle" font-family="Arial" font-size="20" fill="#f4f2f8">☰</text>
+<text x="220" y="75" text-anchor="middle" font-family="Arial" font-weight="700" font-size="20" fill="#9b53ee">Niagara Events</text>
+<rect x="358" y="48" width="42" height="42" rx="13" fill="#24202d"/><circle cx="388" cy="58" r="4" fill="#9b53ee"/><text x="379" y="75" text-anchor="middle" font-family="Arial" font-size="18" fill="#f4f2f8">●</text>
+<rect x="40" y="108" width="360" height="48" rx="15" fill="#201c29" stroke="#332b40"/><text x="60" y="138" font-family="Arial" font-size="13" fill="#8e8798">⌕  Search events or locations</text>
+<rect x="40" y="174" width="88" height="34" rx="17" fill="url(#g)"/><text x="84" y="196" text-anchor="middle" font-family="Arial" font-weight="700" font-size="11" fill="white">All Events</text>
+<rect x="136" y="174" width="62" height="34" rx="17" fill="#24202d"/><text x="167" y="196" text-anchor="middle" font-family="Arial" font-size="11" fill="#c7c1cf">Music</text>
+<rect x="206" y="174" width="86" height="34" rx="17" fill="#24202d"/><text x="249" y="196" text-anchor="middle" font-family="Arial" font-size="11" fill="#c7c1cf">Food &amp; Wine</text>
+<rect x="300" y="174" width="58" height="34" rx="17" fill="#24202d"/><text x="329" y="196" text-anchor="middle" font-family="Arial" font-size="11" fill="#c7c1cf">Arts</text>
+<text x="40" y="250" font-family="Arial" font-weight="700" font-size="22" fill="#f5f2f8">Upcoming Events</text><text x="400" y="250" text-anchor="end" font-family="Arial" font-size="12" fill="#a35af0">See all</text>
+<g>
+<rect x="40" y="272" width="172" height="226" rx="18" fill="#1b1723" stroke="#322a3f"/>
+<rect x="40" y="272" width="172" height="150" rx="18" fill="url(#hero)"/><circle cx="188" cy="294" r="15" fill="#15121dcc"/><text x="188" y="300" text-anchor="middle" font-family="Arial" font-size="16" fill="#f5f2f8">♡</text>
+<text x="54" y="448" font-family="Arial" font-size="11" fill="#8e8798">Mar 15 - 16, 2026</text><text x="54" y="472" font-family="Arial" font-weight="700" font-size="14" fill="#f4f2f8">Niagara Music</text><text x="54" y="490" font-family="Arial" font-weight="700" font-size="14" fill="#f4f2f8">Festival</text>
+<rect x="228" y="272" width="172" height="226" rx="18" fill="#1b1723" stroke="#322a3f"/>
+<rect x="228" y="272" width="172" height="150" rx="18" fill="#2d1d25"/><circle cx="376" cy="294" r="15" fill="#15121dcc"/><text x="376" y="300" text-anchor="middle" font-family="Arial" font-size="16" fill="#f5f2f8">♡</text>
+<text x="242" y="448" font-family="Arial" font-size="11" fill="#8e8798">Mar 22, 2026</text><text x="242" y="472" font-family="Arial" font-weight="700" font-size="14" fill="#f4f2f8">Falls Wine &amp;</text><text x="242" y="490" font-family="Arial" font-weight="700" font-size="14" fill="#f4f2f8">Dine</text>
+</g>
+<g>
+<rect x="40" y="514" width="172" height="226" rx="18" fill="#1b1723" stroke="#322a3f"/>
+<rect x="40" y="514" width="172" height="150" rx="18" fill="#1c2d2c"/><circle cx="188" cy="536" r="15" fill="#15121dcc"/><text x="188" y="542" text-anchor="middle" font-family="Arial" font-size="16" fill="#f5f2f8">♡</text>
+<text x="54" y="690" font-family="Arial" font-size="11" fill="#8e8798">Apr 5 - 6, 2026</text><text x="54" y="714" font-family="Arial" font-weight="700" font-size="14" fill="#f4f2f8">Niagara Arts Walk</text>
+<rect x="228" y="514" width="172" height="226" rx="18" fill="#1b1723" stroke="#322a3f"/>
+<rect x="228" y="514" width="172" height="150" rx="18" fill="#2b223d"/><circle cx="376" cy="536" r="15" fill="#15121dcc"/><text x="376" y="542" text-anchor="middle" font-family="Arial" font-size="16" fill="#f5f2f8">♡</text>
+<text x="242" y="690" font-family="Arial" font-size="11" fill="#8e8798">Apr 12, 2026</text><text x="242" y="714" font-family="Arial" font-weight="700" font-size="14" fill="#f4f2f8">Jazz by the</text><text x="242" y="732" font-family="Arial" font-weight="700" font-size="14" fill="#f4f2f8">Vineyard</text>
+</g>
+<rect x="40" y="785" width="360" height="70" rx="22" fill="#0d0b12" stroke="#292332"/>
+<text x="76" y="817" text-anchor="middle" font-family="Arial" font-size="17" fill="#a35af0">⌂</text><text x="76" y="840" text-anchor="middle" font-family="Arial" font-size="10" fill="#a35af0">Discover</text>
+<text x="148" y="817" text-anchor="middle" font-family="Arial" font-size="17" fill="#7f788a">▣</text><text x="148" y="840" text-anchor="middle" font-family="Arial" font-size="10" fill="#7f788a">Tickets</text>
+<text x="220" y="817" text-anchor="middle" font-family="Arial" font-size="17" fill="#7f788a">⌖</text><text x="220" y="840" text-anchor="middle" font-family="Arial" font-size="10" fill="#7f788a">Map</text>
+<text x="292" y="817" text-anchor="middle" font-family="Arial" font-size="17" fill="#7f788a">♡</text><text x="292" y="840" text-anchor="middle" font-family="Arial" font-size="10" fill="#7f788a">Saved</text>
+<text x="364" y="817" text-anchor="middle" font-family="Arial" font-size="17" fill="#7f788a">◉</text><text x="364" y="840" text-anchor="middle" font-family="Arial" font-size="10" fill="#7f788a">Profile</text>
+</svg>
