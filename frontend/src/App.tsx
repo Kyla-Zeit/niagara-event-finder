@@ -21,7 +21,14 @@ export default function App() {
         <TooltipProvider>
           <Toaster />
           <Sonner />
-          <BrowserRouter>
+          <BrowserRouter basename={import.meta.env.BASE_URL}>
+            {import.meta.env.VITE_DEMO_MODE === "true" && (
+              <div className="mx-auto max-w-lg px-4 pt-3 text-center text-xs text-muted-foreground">
+                Live demo: browsing, search, filters, and guest favorites work here.
+                Accounts and saved favorites need the Spring Boot backend running
+                locally — see the README.
+              </div>
+            )}
             <Routes>
               <Route path="/" element={<Index />} />
               <Route path="/tickets" element={<Tickets />} />

@@ -242,7 +242,7 @@ export default function Profile() {
       confirmAndReturnIfNeeded(u);
       signInForm.reset({ email: "", password: "" });
     } catch {
-      toast.error("Sign in failed", { description: "Backend not reachable (expected on 8081)." });
+      toast.error("Sign in failed", { description: import.meta.env.VITE_DEMO_MODE === "true" ? "Accounts need the local Spring Boot backend; this live demo is frontend-only." : "Backend not reachable (expected on 8081)." });
     }
   };
 
@@ -266,7 +266,7 @@ export default function Profile() {
       confirmAndReturnIfNeeded(u);
       signUpForm.reset({ name: "", email: "", password: "", confirmPassword: "" });
     } catch {
-      toast.error("Sign up failed", { description: "Backend not reachable (expected on 8081)." });
+      toast.error("Sign up failed", { description: import.meta.env.VITE_DEMO_MODE === "true" ? "Accounts need the local Spring Boot backend; this live demo is frontend-only." : "Backend not reachable (expected on 8081)." });
     }
   };
 
