@@ -2,6 +2,8 @@
 
 **A full-stack event discovery application for browsing, saving, and managing local events across the Niagara region.**
 
+> **▶ Try it live: https://kyla-zeit.github.io/niagara-event-finder/** — no install or account needed to browse, search, filter, and stage guest favorites. The live demo is the frontend only: creating an account and persisting favorites through the API need the Spring Boot backend running locally (see [Run locally](#run-locally)), and the demo says so in the app.
+
 Niagara Event Finder combines a mobile-first React interface with a Spring Boot backend to create a focused event-discovery experience. Users can browse curated Niagara events, search by title or location, filter by category, open detailed event views, create an account, and maintain a persistent favorites list.
 
 The project pairs a polished consumer-facing UI with a Java backend for authentication and saved-event persistence.
@@ -44,7 +46,7 @@ The project pairs a polished consumer-facing UI with a Java backend for authenti
 | Client data | TanStack React Query + localStorage for guest state |
 | Validation | React Hook Form + Zod |
 | UI | Tailwind CSS + shadcn/ui + Framer Motion + Lucide |
-| Testing | Vitest |
+| Testing | Vitest (frontend); GitHub Actions lint, test, and build |
 
 ## Discovery workflow
 
@@ -228,7 +230,7 @@ In another terminal:
 
 ```bash
 cd frontend
-npm install
+npm ci
 npm run dev
 ```
 
@@ -298,4 +300,4 @@ niagara-event-finder/
 
 Niagara Event Finder is a portfolio-scale full-stack application. Event discovery currently uses curated local seed data rather than a live external events provider, and the Map and Tickets routes are scaffolded for future development. Authentication and favorites are wired through the Spring Boot application and local H2 persistence.
 
-Potential next steps include a live events provider, production database, real interactive mapping, ticket-provider integrations, session/token-based authentication, and deployment configuration.
+Potential next steps include a live events provider, production database, real interactive mapping, ticket-provider integrations, and session/token-based authentication. The frontend deploys to GitHub Pages from `main` through GitHub Actions; the backend is not hosted, which is why accounts are local-only for now. Sample events are curated seed data with illustrative dates, not a live listings feed, so check the venue before planning around any of them.
